@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">  
+    <title>TATA SURYA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <div class="kotak">
+     <audio id="back" src="Bruno Mars - It Will Rain (Official Music Video) - (256 Kbps).mp3"></audio>
+     
+     <button id="btn-audio"><img id="ikon" src="suara mute.png" alt=""></button>
+    
+    <audio id="suara" src="tombol1.mp3"></audio>
+       <div class="atas">
+        <h1>TATA SUTYA</h1>
+        <h3>SELAMAT DATANG DI WEBSITE TATA SURYA</h3>
+       </div>
+       <div class="tengah">
+        <img src="astronot/download (3).jpg" alt="">
+       </div>
+       <div class="bawah">
+        <button id="btn">mulai</button>
+       </div>
+      
+   </div>
+
+   <script>
+   const volume= document.getElementById("btn-audio")
+   const gambar= document.getElementById("ikon");
+   const audio= document.getElementById("back");
+
+    const tombol= document.getElementById("btn");
+    const klik= document.getElementById("suara");
+
+      tombol.addEventListener("click" ,function(){
+    klik.play();
+      });
+
+   volume.addEventListener("click", function(){
+      if(audio.paused){
+         audio.play();
+         gambar.src="suara aktif.png";
+      }else {
+         audio.pause();
+         gambar.src="suara mute.png";
+      }
+   }) 
+      
+      
+   </script>
+</body>
+</html>
